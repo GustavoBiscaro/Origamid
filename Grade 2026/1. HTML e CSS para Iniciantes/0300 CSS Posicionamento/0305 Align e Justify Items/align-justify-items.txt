@@ -1,0 +1,77 @@
+00. justify-items
+É uma propriedade CSS que controla o alinhamento horizontal dos elementos dentro de suas células em um Grid (considerando a escrita padrão, da esquerda para a direita).
+
+Ela permite posicionar os elementos no eixo horizontal sem necessariamente ocupar toda a largura disponível.
+
+Exemplo
+css
+.container {
+  display: grid;
+  grid-template-columns: 200px 200px;
+  justify-items: center;
+}
+
+
+
+1. place-items
+Define o alinhamento de todos os elementos filhos dentro de suas respectivas células do Grid.
+
+É um atalho para:
+place-items: align-items justify-items;
+
+Exemplo:
+
+.container {
+  display: grid;
+  place-items: center;
+}
+
+Isso equivale a:
+
+.container {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+}
+
+2. place-self
+Define o alinhamento de um elemento específico, individualmente.
+
+É um atalho para:
+place-self: align-self justify-self;
+
+Exemplo:
+
+.item {
+  place-self: center;
+}
+
+Isso equivale a:
+
+.item {
+  align-self: center;
+  justify-self: center;
+}
+
+4. Valores que você pode usar
+As duas propriedades aceitam valores como:
+
+place-items: center;
+place-items: start;
+place-items: end;
+place-items: stretch;
+
+place-self: center;
+place-self: start;
+place-self: end;
+place-self: stretch;
+
+A ordem é sempre:
+
+Primeiro valor: eixo vertical (align).
+Segundo valor: eixo horizontal (justify).
+
+Dica para memorizar:
+
+place-items: posiciona todos os filhos.
+place-self: posiciona a si mesmo (um elemento específico).
